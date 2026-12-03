@@ -1,6 +1,8 @@
 # What the NFL salary cap does (and does not) buy: visual analytics, 2020–2025
 
-**Visual Analytic Dashboards (IST 737) · Syracuse University · team project · Akuete Giana Mathey-Apossan with Maddy Forster, Hunter Geise and Srikanth Mannepalli**
+**Team project · Visual Analytic Dashboards (IST 737) · Syracuse University**
+
+**Team:** Maddy Forster, Hunter Geise, Akuete Giana Mathey-Apossan and Srikanth Mannepalli. This is the team's work; the portfolio shows it as a shared project.
 
 **One-line result:** across 96 NFL team-seasons (2023–2025), total cap spending has no relationship with win percentage (r = −0.01), but cap money tied up on injured reserve and similar lists does (r = −0.58). Cap spent on the active 53-man roster moves the other way (r = +0.51).
 
@@ -42,4 +44,4 @@ python salary_analysis.py   # writes output/cap_vs_winning.csv and .png
 ```
 
 ## Skills shown
-Data cleaning and validation (finding the inflated 2020–2022 totals) · correlation analysis · honest sensitivity checks · dashboard design in Tableau (team workbooks available on request) · teamwork on a four-person project.
+Data cleaning and validation (finding the inflated 2020–2022 totals) · correlation analysis · honest sensitivity checks · dashboard design in Tableau (team workbooks available on request) · teamwork on a four-person project (this page is the team's work, not one person's).
