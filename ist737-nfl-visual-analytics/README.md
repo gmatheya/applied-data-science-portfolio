@@ -8,7 +8,7 @@
 
 ![Cap spending vs winning](output/cap_vs_winning.png)
 
-[Analysis script](salary_analysis.py) · [Correlation table](output/cap_vs_winning.csv) · [Salary data](data/Salary_Data.xlsx)
+[Analysis script](salary_analysis.py) · [Correlation table](output/cap_vs_winning.csv) · [Salary data](data/Salary_Data.xlsx) · [Tableau workbooks](tableau/)
 
 ---
 
@@ -37,6 +37,9 @@ Pearson correlation between each cap measure and win percentage, with p-values. 
 ## 5. Decision it supports
 Judge a roster by how much cap sits on healthy, playing players, not by total spend. A front office can track injured-reserve cap as an early warning and favor depth and injury resilience in contract planning.
 
+## Tableau workbooks
+The team built two workbooks: `teams_spending_impacts_winning.twb` and `project-view.twb`. Personal file paths were removed. They point to `data/Salary_Data.xlsx` and to the play-by-play file, which is not published, so the play-by-play views will not load without that file.
+
 ## Reproduce
 ```
 pip install pandas openpyxl scipy matplotlib
@@ -44,4 +47,4 @@ python salary_analysis.py   # writes output/cap_vs_winning.csv and .png
 ```
 
 ## Skills shown
-Data cleaning and validation (finding the inflated 2020–2022 totals) · correlation analysis · honest sensitivity checks · dashboard design in Tableau (team workbooks available on request) · teamwork on a four-person project (this page is the team's work, not one person's).
+Data cleaning and validation (finding the inflated 2020–2022 totals) · correlation analysis · honest sensitivity checks · dashboard design in Tableau (the team's two workbooks are in `tableau/`) · teamwork on a four-person project (this page is the team's work, not one person's).
