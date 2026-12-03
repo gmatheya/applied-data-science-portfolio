@@ -1,6 +1,6 @@
 # What the NFL salary cap does (and does not) buy: visual analytics, 2020–2025
 
-**Team project · Visual Analytic Dashboards (IST 737) · Syracuse University**
+**Team project · Visual Analytic Dashboards (IST 737, Spring 2026) · Syracuse University**
 
 **Team:** Maddy Forster, Hunter Geise, Akuete Giana Mathey-Apossan and Srikanth Mannepalli. This is the team's work; the portfolio shows it as a shared project.
 
